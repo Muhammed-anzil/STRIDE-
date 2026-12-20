@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STRIDE | The Stage</title><meta name="description" content="Iconic footwear from Nike, Adidas, Jordan, Puma, Vans, Converse and more.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=5"></head><body>
+<header id="siteHeader">
+  <nav aria-label="Primary"><a href="#/shop">Shop</a><a href="#/brands">Brands</a><a href="#/shop?new=1">New drops</a></nav>
+  <a class="logo" href="#/">STRIDE</a>
+  <div class="tools">
+    <button id="searchBtn" class="icon-btn" aria-label="Search shoes"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+    <button id="wishBtn" class="icon-btn wish-nav" aria-label="Wishlist"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.7-9.6-9.1C.8 8 2.8 4.5 6.4 4.5c2 0 3.7 1.1 5.6 3 1.9-1.9 3.6-3 5.6-3 3.6 0 5.6 3.5 4 6.9-2.1 4.4-9.6 9.1-9.6 9.1z"/></svg><span id="wishCount">0</span></button>
+    <button id="accountBtn" class="icon-btn acct-nav" aria-label="Account and sign in"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg><span class="acct-dot" aria-hidden="true"></span></button>
+    <button id="cartBtn" class="quiet bag-btn">Bag (0)</button>
+  </div>
+  <div class="scroll-prog" id="prog" aria-hidden="true"></div>
+</header>
+<main id="view"></main>
+<footer>
+  <b>STRIDE</b>
+  <div class="ft-actions">
+    <button id="ordersBtn" class="ft-link">Orders</button>
+    <button id="account" class="ft-link">Sign in</button>
+  </div>
+  <span>Free shipping across India · COD, UPI & cards</span>
+</footer>
+<div id="qvMount"></div>
+<div id="bagMount"></div>
+<div id="acctMount"></div>
+<dialog id="dlg"><button id="close" class="ghost">Close</button><div id="body"></div></dialog>
+<div id="toast" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/ScrollTrigger.min.js"></script>
+<script type="module" src="/app.js?v=5"></script></body></html>

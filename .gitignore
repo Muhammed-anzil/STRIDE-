@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+img-backup/
+img-cutout/
+public/img-backup/
+public/img-cutout/
+.DS_Store
+Thumbs.db
