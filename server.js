@@ -242,4 +242,4 @@ createServer(async (req, res) => {
     res.statusCode = Number.isInteger(e.code) ? e.code : 500;
     res.end(JSON.stringify({ error: res.statusCode === 500 ? 'Something went wrong' : e.message }));
   }
-}).listen(PORT, () => console.log('Shop running at ' + BASE_URL));
+}).listen(PORT, '0.0.0.0', () => console.log('Shop running at ' + BASE_URL));
